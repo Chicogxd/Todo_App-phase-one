@@ -1,0 +1,40 @@
+# depslib dependency file v1.0
+1773512113 source:d:\cpp\cpp project\todo_app\task.cpp
+	"Task.h"
+	<sstream>
+	<ctime>
+	<vector>
+	<stdexcept>
+
+1773511317 d:\cpp\cpp project\todo_app\task.h
+	<string>
+	<chrono>
+	<iomanip>
+	<cctype>
+	<algorithm>
+	<stdexcept>
+
+1773512745 source:d:\cpp\cpp project\todo_app\main.cpp
+	"TodoManager.h"
+	<iostream>
+	<sstream>
+	<iomanip>
+	<map>
+	<functional>
+
+1773512135 d:\cpp\cpp project\todo_app\todomanager.h
+	"Task.h"
+	<vector>
+	<map>
+	<string>
+	<functional>
+	<algorithm>
+
+1773513580 source:d:\cpp\cpp project\todo_app\todomanager.cpp
+	"TodoManager.h"
+	<fstream>
+	<iostream>
+	<sstream>
+	<algorithm>
+	<iterator>
+
